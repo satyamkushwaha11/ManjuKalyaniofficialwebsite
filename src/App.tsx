@@ -5,6 +5,7 @@
 
 import { useState, useCallback } from 'react';
 import { MotionConfig } from 'motion/react';
+import { Analytics } from '@vercel/analytics/react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import DivineDarshan from './components/DivineDarshan';
@@ -43,6 +44,7 @@ export default function App() {
             <Contact prefilledSubject={inquirySubject} />
           </main>
           <Footer />
+          <Analytics />
         </div>
       </MotionConfig>
     </LanguageProvider>
