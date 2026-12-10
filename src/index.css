@@ -1,0 +1,94 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Tiro+Devanagari+Hindi:ital@0;1&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&family=Noto+Sans+Gujarati:wght@400;500;600;700&family=Noto+Sans+Kannada:wght@400;500;600;700&family=Noto+Sans+Malayalam:wght@400;500;600;700&display=swap');
+
+@theme {
+  --font-serif: "Cormorant Garamond", "Tiro Devanagari Hindi", serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Devanagari", sans-serif;
+  --font-hindi: "Tiro Devanagari Hindi", "Noto Sans Devanagari", serif;
+  --font-devanagari-sans: "Noto Sans Devanagari", "Plus Jakarta Sans", sans-serif;
+
+  --color-saffron: #D97706;
+  --color-saffron-bright: #FF9933;
+  --color-maroon: #7A1212;
+  --color-cream: #F8F3EA;
+  --color-gold: #C59B27;
+  --color-vermilion: #C83E2B;
+}
+
+@layer base {
+  :root {
+    --bg-primary: #FCF9F4;
+    --text-primary: #1C1917;
+    --card-bg: #FFFFFF;
+    --border-color: rgba(122, 18, 18, 0.12);
+    --font-active-display: "Tiro Devanagari Hindi", "Cormorant Garamond", serif;
+    --font-active-body: "Noto Sans Devanagari", "Plus Jakarta Sans", sans-serif;
+  }
+
+  html[data-lang="en"] {
+    --font-active-display: "Cormorant Garamond", Georgia, serif;
+    --font-active-body: "Plus Jakarta Sans", system-ui, sans-serif;
+  }
+
+  html[data-lang="hi"],
+  html[data-lang="sa"],
+  html[data-lang="mr"] {
+    --font-active-display: "Tiro Devanagari Hindi", "Noto Sans Devanagari", serif;
+    --font-active-body: "Noto Sans Devanagari", "Plus Jakarta Sans", sans-serif;
+  }
+
+  html[data-lang="gu"] {
+    --font-active-display: "Noto Sans Gujarati", serif;
+    --font-active-body: "Noto Sans Gujarati", "Plus Jakarta Sans", sans-serif;
+  }
+
+  html[data-lang="bn"] {
+    --font-active-display: "Noto Sans Bengali", serif;
+    --font-active-body: "Noto Sans Bengali", "Plus Jakarta Sans", sans-serif;
+  }
+
+  html[data-lang="ta"] {
+    --font-active-display: "Noto Sans Tamil", serif;
+    --font-active-body: "Noto Sans Tamil", "Plus Jakarta Sans", sans-serif;
+  }
+
+  html[data-lang="te"] {
+    --font-active-display: "Noto Sans Telugu", serif;
+    --font-active-body: "Noto Sans Telugu", "Plus Jakarta Sans", sans-serif;
+  }
+
+  html[data-lang="kn"] {
+    --font-active-display: "Noto Sans Kannada", serif;
+    --font-active-body: "Noto Sans Kannada", "Plus Jakarta Sans", sans-serif;
+  }
+
+  html[data-lang="ml"] {
+    --font-active-display: "Noto Sans Malayalam", serif;
+    --font-active-body: "Noto Sans Malayalam", "Plus Jakarta Sans", sans-serif;
+  }
+
+  html {
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: var(--font-active-body);
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-active-display);
+    text-wrap: balance;
+  }
+}
+
+.font-hindi {
+  font-family: var(--font-active-body);
+}
+
+.font-display-serif {
+  font-family: var(--font-active-display);
+}
